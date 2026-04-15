@@ -1,0 +1,204 @@
+/* 1. تعريف المتغيرات للألوان لضمان التوحيد */
+:root {
+    --primary-color: #684b06;    /* أزرق غامق */
+    --secondary-color: #272809;  /* أزرق فاتح */
+    --accent-color: #e74c3c;     /* أحمر للتنبيه */
+    --bg-color: #f8f9fa;         /* خلفية فاتحة مريحة */
+    --text-color: #333;
+    --white: #ffffff;
+    --transition: all 0.3s ease;
+}
+
+/* 2. الإعدادات العامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* 3. الهيدر وشريط التنقل */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+/* تأثير مرور الماوس على الروابط */
+nav ul li a:hover {
+    background-color: var(--secondary-color);
+}
+
+/* 4. المحتوى الرئيسي */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    min-height: 75vh;
+}
+
+section {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: var(--primary-color);
+    margin-bottom: 25px;
+    border-left: 5px solid var(--secondary-color);
+    padding-left: 15px;
+}
+
+.link {
+
+    color : #1058ff
+}
+/* 5. تنسيق الجدول (My Courses) */
+.table-container {
+    overflow-x: auto; /* للتجاوب على الموبايل */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    font-weight: 600;
+}
+
+/* تأثير مرور الماوس على الصفوف */
+tr:hover {
+    background-color: #f1f9ff;
+    transition: var(--transition);
+}
+
+/* 6. تنسيق النماذج (Forms) */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--primary-color);
+}
+
+input, textarea {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+input:focus, textarea:focus {
+    border-color: var(--secondary-color);
+    outline: none;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.2);
+}
+
+button {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    margin-top : 15px;
+    font-weight: bold;
+    transition: var(--transition);
+}
+
+button:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+button a {
+    text-decoration: none;
+    color: var(--white);
+}
+/* 7. الفوتر */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+}
+
+/* 8. التجاوب (Media Queries) */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul li {
+        margin: 0 5px;
+    }
+    section {
+        padding: 20px;
+    }
+}
