@@ -1,15 +1,13 @@
-/* 1. تعريف المتغيرات للألوان لضمان التوحيد */
 :root {
-    --primary-color: #684b06;    /* أزرق غامق */
-    --secondary-color: #272809;  /* أزرق فاتح */
-    --accent-color: #e74c3c;     /* أحمر للتنبيه */
-    --bg-color: #f8f9fa;         /* خلفية فاتحة مريحة */
+    --primary-color: #684b06;    
+    --secondary-color: #272809;  
+    --accent-color: #e74c3c;     
+    --bg-color: #f8f9fa;        
     --text-color: #333;
     --white: #ffffff;
     --transition: all 0.3s ease;
 }
 
-/* 2. الإعدادات العامة */
 * {
     margin: 0;
     padding: 0;
@@ -23,7 +21,6 @@ body {
     line-height: 1.6;
 }
 
-/* 3. الهيدر وشريط التنقل */
 header {
     background-color: var(--primary-color);
     color: var(--white);
@@ -67,12 +64,10 @@ nav ul li a {
     border-radius: 4px;
 }
 
-/* تأثير مرور الماوس على الروابط */
 nav ul li a:hover {
     background-color: var(--secondary-color);
 }
 
-/* 4. المحتوى الرئيسي */
 main {
     max-width: 1000px;
     margin: 40px auto;
@@ -98,9 +93,8 @@ h2 {
 
     color : #1058ff
 }
-/* 5. تنسيق الجدول (My Courses) */
 .table-container {
-    overflow-x: auto; /* للتجاوب على الموبايل */
+    overflow-x: auto;
 }
 
 table {
@@ -121,13 +115,11 @@ th {
     font-weight: 600;
 }
 
-/* تأثير مرور الماوس على الصفوف */
 tr:hover {
     background-color: #f1f9ff;
     transition: var(--transition);
 }
 
-/* 6. تنسيق النماذج (Forms) */
 form {
     display: flex;
     flex-direction: column;
@@ -181,7 +173,6 @@ button a {
     text-decoration: none;
     color: var(--white);
 }
-/* 7. الفوتر */
 footer {
     background-color: var(--primary-color);
     color: var(--white);
@@ -189,7 +180,7 @@ footer {
     padding: 15px;
 }
 
-/* 8. التجاوب (Media Queries) */
+/* التجاوب*/
 @media (max-width: 768px) {
     nav {
         flex-direction: column;
